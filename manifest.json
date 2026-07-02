@@ -1,0 +1,11 @@
+{
+	"id": "tag-handler",
+	"name": "Tag Handler",
+	"version": "1.0.3",
+	"minAppVersion": "1.0.3",
+	"description": "A minimalist plugin that automatically injects tags into the YAML frontmatter of your notes based on typed keywords.",
+	"author": "Thales Medeiros",
+	"authorUrl": "https://www.untaughrod.com/",
+	"fundingUrl": "https://ko-fi.com/untaughrod",
+	"isDesktopOnly": false
+}
